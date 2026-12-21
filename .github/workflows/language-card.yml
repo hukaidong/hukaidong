@@ -1,9 +1,6 @@
 name: Language card
 
 on:
-  schedule:
-    # Daily, off the hour to avoid the Actions cron stampede.
-    - cron: "17 5 * * *"
   workflow_dispatch:
 
 permissions:
